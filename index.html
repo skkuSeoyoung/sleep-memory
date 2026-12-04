@@ -105,7 +105,9 @@ function consentScreen(){
   cb.addEventListener('change',()=>{go.disabled=!cb.checked;});
   mount(
     h('h1',null,'수면과 기억 실험',h('span',{class:'en'},'Sleep & Memory Experiment')),
-    h('p',{class:'mut'},'수업 과제를 위한 소규모 실험입니다. 소요 시간은 약 5분입니다.',h('span',{class:'en'},'A small experiment for a class assignment. It takes about 5 minutes.')),
+    h('div',{class:'card',style:'background:#eef3ff;border-color:#c9d8fb;margin-top:10px'},
+      h('p',{style:'margin:0 0 6px;font-weight:600'},'이 설문·실험은 영어 쓰기 수업의 실험 보고서 과제를 위해 진행됩니다.',h('span',{class:'en',style:'font-size:.85rem;color:#4b5563;font-weight:500'},'This survey/experiment is for an English Writing class experiment report.')),
+      h('p',{class:'mut',style:'margin:0'},'소규모 실험이며, 소요 시간은 약 5분입니다.',h('span',{class:'en'},'It is a small experiment and takes about 5 minutes.'))),
     h('div',{class:'card'},
       h('h2',null,'참여 안내 / Information'),
       h('ul',null,
